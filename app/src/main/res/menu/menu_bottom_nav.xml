@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/waterIntakeFragment"
+        android:icon="@drawable/ic_water_drop"
+        android:title="@string/tab_water" />
+    <item
+        android:id="@+id/selfCareHabitsFragment"
+        android:icon="@drawable/ic_wave"
+        android:title="@string/tab_habits" />
+    <item
+        android:id="@+id/wellnessDashboardFragment"
+        android:icon="@drawable/ic_ocean"
+        android:title="@string/tab_dashboard" />
+    <item
+        android:id="@+id/profileSettingsFragment"
+        android:icon="@drawable/ic_profile"
+        android:title="@string/tab_profile" />
+</menu>
+

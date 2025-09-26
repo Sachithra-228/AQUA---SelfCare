@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/waterIntakeFragment">
+
+    <fragment
+        android:id="@+id/waterIntakeFragment"
+        android:name="com.example.aquaselfcare.WaterIntakeFragment"
+        android:label="@string/tab_water" />
+
+    <fragment
+        android:id="@+id/selfCareHabitsFragment"
+        android:name="com.example.aquaselfcare.SelfCareHabitsFragment"
+        android:label="@string/tab_habits" />
+
+    <fragment
+        android:id="@+id/wellnessDashboardFragment"
+        android:name="com.example.aquaselfcare.WellnessDashboardFragment"
+        android:label="@string/tab_dashboard" />
+
+    <fragment
+        android:id="@+id/profileSettingsFragment"
+        android:name="com.example.aquaselfcare.ProfileSettingsFragment"
+        android:label="@string/tab_profile" />
+
+    <fragment
+        android:id="@+id/remindersFragment"
+        android:name="com.example.aquaselfcare.RemindersFragment"
+        android:label="Reminders" />
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.aquaselfcare.StatisticsFragment"
+        android:label="Statistics" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.aquaselfcare.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>
+

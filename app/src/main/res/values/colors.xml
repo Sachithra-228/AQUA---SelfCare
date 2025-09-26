@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- AQUA Theme Palette -->
+    <color name="aqua_primary">#2196F3</color>
+    <color name="aqua_primary_dark">#1976D2</color>
+    <color name="aqua_primary_light">#E3F2FD</color>
+    <color name="aqua_accent">#64B5F6</color>
+
+    <color name="text_dark">#212121</color>
+    <color name="text_light">#757575</color>
+
+    <!-- Material color roles for M3 fallback -->
+    <color name="md_theme_light_primary">#2196F3</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_secondary">#64B5F6</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#212121</color>
+    <color name="md_theme_light_background">#E3F2FD</color>
+    <color name="md_theme_light_onBackground">#212121</color>
+
+    <color name="md_theme_dark_primary">#90CAF9</color>
+    <color name="md_theme_dark_onPrimary">#0B2A45</color>
+    <color name="md_theme_dark_secondary">#64B5F6</color>
+    <color name="md_theme_dark_onSecondary">#0B2A45</color>
+    <color name="md_theme_dark_surface">#121212</color>
+    <color name="md_theme_dark_onSurface">#E3F2FD</color>
+    <color name="md_theme_dark_background">#0B0F14</color>
+    <color name="md_theme_dark_onBackground">#E3F2FD</color>
+</resources>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_light_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:shapeAppearance="@style/ShapeAppearance.Aqua.Card"
+            app:cardBackgroundColor="@color/aqua_primary"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/greeting_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Build your best habits 🌊"
+                    android:textColor="@color/white"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/current_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Thursday, September 25"
+                    android:textColor="@color/white"
+                    android:alpha="0.9"
+                    android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Weekly Calendar"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:layout_marginBottom="16dp">
+            <LinearLayout
+                android:id="@+id/calendar_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MON 25"
+                    app:chipBackgroundColor="@color/aqua_primary_light"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TUE 26"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="WED 27"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="THU 28"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FRI 29"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SAT 30"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.chip.Chip
+                    style="@style/Widget.Material3.Chip.Suggestion.Elevated"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SUN 01" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:shapeAppearance="@style/ShapeAppearance.Aqua.Card"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none">
+                    <LinearLayout
+                        android:id="@+id/emoji_row"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/emoji_water" android:text="💧" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_leaf" android:text="🌿" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_run" android:text="🏃" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_meditate" android:text="🧘" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_book" android:text="📚" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_sleep" android:text="😴" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_heart" android:text="❤️" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_muscle" android:text="💪" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_brain" android:text="🧠" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_food" android:text="🍎" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_sun" android:text="☀️" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                        <TextView android:id="@+id/emoji_star" android:text="⭐" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/emoji_selector" android:padding="8dp" android:layout_margin="4dp" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_add_habit"
+                    style="@style/Widget.Material3.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Add Habit"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:shapeAppearance="@style/ShapeAppearance.Aqua.Card"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Progress"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/progress_percentage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0%"
+                        android:textStyle="bold"
+                        android:textColor="@color/aqua_primary"
+                        android:textSize="16sp" />
+
+                </LinearLayout>
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progress_overall"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:trackColor="@color/aqua_primary_light"
+                    app:indicatorColor="@color/aqua_primary" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_habits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false" />
+
+    </LinearLayout>
+
+</ScrollView>
+

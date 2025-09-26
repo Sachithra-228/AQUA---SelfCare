@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Aqua SelfCare</string>
+    <string name="tab_water">Water</string>
+    <string name="tab_habits">Habits</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_profile">Profile</string>
+    <!-- Onboarding -->
+    <string name="onb_title_1">Welcome to AQUA Self Care</string>
+    <string name="onb_sub_1">Track your hydration and wellness effortlessly.</string>
+    <string name="onb_title_2">Build Healthy Habits</string>
+    <string name="onb_sub_2">Create routines for body and mind.</string>
+    <string name="onb_title_3">Stay Motivated</string>
+    <string name="onb_sub_3">Get insights, streaks, and reminders.</string>
+</resources>
